@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.bc46e29b.css",
+    "main.js": "/static/js/main.37243d87.js",
+    "static/media/bg.png": "/static/media/bg.991dc39255f002460eb3.png",
+    "static/media/Metropolis-Regular.ttf": "/static/media/Metropolis-Regular.9a24259214bc21155272.ttf",
+    "static/media/Metropolis-SemiBold.ttf": "/static/media/Metropolis-SemiBold.961b794075b8792099fb.ttf",
+    "static/media/Metropolis-Medium.ttf": "/static/media/Metropolis-Medium.5858d497dc671da2f147.ttf",
+    "static/media/Metropolis-ExtraLight.ttf": "/static/media/Metropolis-ExtraLight.4dd9dd453ddec9f9e9b1.ttf",
+    "static/media/Metropolis-Light.ttf": "/static/media/Metropolis-Light.fe7e1847a33891262746.ttf",
+    "index.html": "/index.html",
+    "main.bc46e29b.css.map": "/static/css/main.bc46e29b.css.map",
+    "main.37243d87.js.map": "/static/js/main.37243d87.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bc46e29b.css",
+    "static/js/main.37243d87.js"
+  ]
+}
